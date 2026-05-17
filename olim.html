@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>support for you 💙</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body{
+      font-family:'Segoe UI', sans-serif;
+      overflow-x:hidden;
+    }
+
+    .soft{
+      box-shadow:0 0 25px rgba(120,180,255,0.25);
+    }
+
+    .fade{
+      animation: fadeIn 1s ease forwards;
+      opacity:0;
+      transform: translateY(10px);
+    }
+
+    @keyframes fadeIn{
+      to{opacity:1; transform:translateY(0);}
+    }
+
+    .float{
+      position:fixed;
+      pointer-events:none;
+      animation: up 8s linear infinite;
+      opacity:0.4;
+    }
+
+    @keyframes up{
+      0%{transform:translateY(100vh);}
+      100%{transform:translateY(-10vh);}
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-b from-sky-100 via-blue-100 to-slate-900 text-slate-800">
+
+<script>
+  const emo = ['💙','✨','🫧','☁️'];
+  for(let i=0;i<20;i++){
+    const d=document.createElement('div');
+    d.className='float';
+    d.textContent=emo[Math.floor(Math.random()*emo.length)];
+    d.style.left=Math.random()*100+'vw';
+    d.style.fontSize=(16+Math.random()*18)+'px';
+    d.style.animationDuration=(6+Math.random()*6)+'s';
+    document.body.appendChild(d);
+  }
+</script>
+
+<!-- CARD UTAMA -->
+<section class="min-h-screen flex items-center justify-center px-6">
+
+  <div class="text-center max-w-2xl bg-white/70 backdrop-blur-xl p-10 rounded-[2rem] soft fade">
+
+    <h1 class="text-4xl md:text-5xl font-bold text-sky-600">
+      semangatttt teruss yaa sayanggg 💙
+    </h1>
+
+    <p class="mt-6 text-sm md:text-base leading-relaxed">
+      aku tau kamu lagi capee banget akhir" iniii,
+      olimpiade itu emg ga gampang, apalagi klo kamu harus ngejar banyak hal sekaligus.
+      <br><br>
+      klo kamu ngerasa pengen istirahat sebentar, itu gapapa bngt.
+      toh, kamu juga manusia, bukan robot.
+      <br><br>
+      klo isi otak kmu juga lagi penuh dan kamu ngerasa pengen ngelepas beban,
+      kamu bisaa cerita ke akuuuu yaaaaaa.
+      <br><br>
+      aku percaya kamu bisaa, kan ini juga demi masa depan kamu nantinyaaa,
+      kamu udaa kereennn bangett sumpaa
+      <br><br>
+      ga perlu sempurna, pelan" juga gapapaa.
+      yang penting kamu terus jalan yaaw.
+      <br><br>
+      aduu ya ampun, zuzurrr ini aku uda bingung mau ngomong apalagiiii....
+      intinya SEMANGATT TERUS YAA SAYANGKUU!! 
+    </p>
+
+    <div class="mt-8 bg-sky-200/50 p-6 rounded-2xl">
+      <p class="font-semibold text-sky-700">
+        💡 reminder kecil:
+      </p>
+      <p class="mt-2 text-sm">
+        makan yaa, istirahat juga, jangan maksa diri terlalu keras, okeeyy???
+      </p>
+    </div>
+
+    <p class="mt-8 text-slate-600 text-sm">
+      akuu di sini selaluu dukung kamuuu 💙
+    </p>
+
+    <div class="mt-8">
+      <a href="index.html"
+         class="inline-block bg-sky-500 text-white px-6 py-3 rounded-2xl font-bold hover:scale-105 transition">
+        balik ke home 🫧
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>for you 💙</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body{
+      font-family:'Segoe UI', sans-serif;
+      overflow-x:hidden;
+    }
+
+    .fade{
+      animation: fadeIn 1s ease forwards;
+      opacity:0;
+      transform: translateY(10px);
+    }
+
+    @keyframes fadeIn{
+      to{opacity:1; transform:translateY(0);}
+    }
+
+    .soft{
+      box-shadow:0 0 25px rgba(120,180,255,0.25);
+    }
+
+    .float{
+      position:fixed;
+      pointer-events:none;
+      animation: up 8s linear infinite;
+      opacity:0.5;
+    }
+
+    @keyframes up{
+      0%{transform:translateY(100vh);} 
+      100%{transform:translateY(-10vh);}
+    }
+
+    .btn{
+      transition:0.2s ease;
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-b from-sky-100 via-blue-100 to-slate-900 text-slate-800">
+
+  <audio id="bgm" loop>
+    <source src="I Love You 3000 - Stephanie Poetri.mp3" type="audio/mpeg">
+  </audio>
+
+  <button onclick="startMusic()" class="fixed bottom-4 right-4 bg-white/80 px-4 py-2 rounded-xl soft">
+    🎵 music
+  </button>
+
+  <script>
+  let playing = false;
+
+  function startMusic(){
+    const audio = document.getElementById("bgm");
+
+    if(!playing){
+      audio.play();
+      playing = true;
+    } else {
+      audio.pause();
+      playing = false;
+    }
+  }
+  </script>
+
+<script>
+  const emo = ['💙','✨','☁️','🫧'];
+  for(let i=0;i<25;i++){
+    const d=document.createElement('div');
+    d.className='float';
+    d.textContent=emo[Math.floor(Math.random()*emo.length)];
+    d.style.left=Math.random()*100+'vw';
+    d.style.fontSize=(16+Math.random()*18)+'px';
+    d.style.animationDuration=(5+Math.random()*6)+'s';
+    document.body.appendChild(d);
+  }
+</script>
+
+<!-- HERO -->
+<section class="min-h-screen flex items-center justify-center px-6">
+  <div class="text-center max-w-3xl bg-white/70 backdrop-blur-xl p-10 rounded-[2rem] soft fade">
+
+    <h1 class="text-5xl font-bold text-sky-600">heyyy youuu 💙</h1>
+
+    <p class="mt-6 leading-relaxed">
+      i was honestly smiling so hard pas liat pap kamu tadi (´▽`ʃ♡ƪ)
+      <br><br>
+      kamu ganteng bangeyy ciiii, lucuuu juga… kea “bro how is this real??”
+      <br><br>
+      aku jadi makin calm + seneng banget tww kamu uda bales lagi  ლ(╹◡╹ლ)
+    </p>
+
+  </div>
+</section>
+
+<!-- PHOTO DUMP -->
+<section class="px-6 pb-20">
+  <div class="max-w-5xl mx-auto bg-white/70 backdrop-blur-xl p-8 rounded-[2rem] soft fade">
+
+    <h2 class="text-3xl font-bold text-sky-600 mb-6 text-center">my fav person dump 📸</h2>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-4 auto-rows-[200px]">
+        <div class="relative group overflow-hidden rounded-2xl">
+          <img src="img/pap1.jpeg"
+               class="w-full h-full object-cover group-hover:scale-110 transition duration-300" />
+
+          <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white text-sm text-center p-3">
+            ini syp yaa, kok imuff sekalihh??!! xvx
+          </div>
+        </div>
+
+        <div class="relative group overflow-hidden rounded-2xl">
+          <img src="img/pap2.jpeg"
+               class="w-full h-full object-cover group-hover:scale-110 transition duration-300" />
+
+          <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white text-sm text-center p-3">
+            mamahh, ada malinggg. maling hati ak maksudnya :3
+          </div>
+        </div>
+
+        <div class="relative group overflow-hidden rounded-2xl">
+          <img src="img/WhatsApp Image 2026-05-17 at 10.57.02 AM (1).jpeg"
+               class="w-full h-full object-cover group-hover:scale-110 transition duration-300" />
+
+          <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white text-sm text-center p-3">
+            cowo kiw kiw. awas dimakan ama paus, soalnya km gtg :o
+          </div>
+        </div>
+
+        <div class="relative group overflow-hidden rounded-2xl">
+          <img src="img/WhatsApp Image 2026-05-17 at 10.57.02 AM.jpeg"
+               class="w-full h-full object-cover group-hover:scale-110 transition duration-300" />
+
+          <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white text-sm text-center p-3">
+            mamahh, ada maling part 2. kiw kiw, culik aku donk :p
+          </div>
+        </div>
+
+        <div class="relative group overflow-hidden rounded-2xl">
+          <img src="img/WhatsApp Image 2026-05-17 at 10.57.03 AM (1).jpeg"
+               class="w-full h-full object-cover group-hover:scale-110 transition duration-300" />
+
+          <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white text-sm text-center p-3">
+            muduran dikit bisa ga? gantengnya kelewatan soalnya (￣y▽,￣)╭ 
+          </div>
+        </div>
+
+        <div class="relative group overflow-hidden rounded-2xl">
+          <img src="img/WhatsApp Image 2026-05-17 at 10.57.03 AM.jpeg"
+               class="w-full h-full object-cover group-hover:scale-110 transition duration-300" />
+
+          <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center text-white text-sm text-center p-3">
+            aura bocil ff nya kuat bangey jirs?! (ˉ▽￣～)
+          </div>
+        </div>
+    </div>
+
+    <p class="text-center mt-6 text-slate-600">
+      ngeliat kamu di semua foto ini tuuu… illegal handsome behavior (￣y▽,￣)╭ 
+    </p>
+
+  </div>
+</section>
+
+<!-- MESSAGE -->
+<section class="px-6 pb-20">
+  <div class="max-w-3xl mx-auto bg-white/70 backdrop-blur-xl p-8 rounded-[2rem] soft fade">
+
+    <h2 class="text-3xl font-bold text-sky-600 mb-4">real talk yaa 💙</h2>
+
+    <p>
+      akuu senengg kamuu bales chat akkk
+      <br><br>
+      tadi takut bngt klo km beneran ga mw bales, huehue
+      <br><br>
+      makasii ya udah loavvv… itu means a lot to me
+      <br><br>
+      aku bakal lebii careful lagi ke depannya
+    </p>
+
+  </div>
+</section>
+
+<section class="px-6 pb-28">
+  <div class="max-w-3xl mx-auto text-center bg-gradient-to-r from-sky-400 to-blue-900 text-white p-10 rounded-[2rem] soft fade">
+
+    <h2 class="text-4xl font-bold mb-4">sooo… (；′⌒`)</h2>
+
+    <p id="msg" class="mb-6 text-lg">
+      kamu masii kesel gaaa? pilih yaw loavvv 💙
+    </p>
+
+    <div class="flex flex-col md:flex-row gap-4 justify-center">
+
+      <button class="btn bg-white text-blue-600 px-6 py-3 rounded-2xl font-bold"
+        onclick="mad()">
+        i’m still mad 😤
+      </button>
+
+      <button class="btn bg-white text-blue-600 px-6 py-3 rounded-2xl font-bold"
+        onclick="forgive()">
+        ok i forgive you 💙
+      </button>
+
+    </div>
+
+  </div>
+</section>
+
+<style>
+.glow-btn{
+  position: relative;
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 16px;
+  font-weight: bold;
+  color: #2563eb;
+  background: white;
+  transition: 0.3s;
+  overflow: hidden;
+}
+
+.glow-btn::before{
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg, #60a5fa, #3b82f6, #93c5fd, #60a5fa);
+  animation: spin 4s linear infinite;
+  opacity: 0.4;
+}
+
+.glow-btn span{
+  position: relative;
+  z-index: 2;
+}
+
+.glow-btn:hover{
+  transform: scale(1.05);
+}
+
+@keyframes spin{
+  0%{transform: rotate(0deg);}
+  100%{transform: rotate(360deg);}
+}
+</style>
+
+<a href="olim.html" class="glow-btn">
+  <span>support for your olymp 💙</span>
+</a>
+
+<script>
+function mad(){
+  document.getElementById("msg").innerHTML = 
+  "yaahhhh, yaudaa gapapaa 😔 aku bakal tunggu kamu sampe kamu maafin akuu yaaw… aku ga bakal maksa.";
+}
+
+function forgive(){
+  document.getElementById("msg").innerHTML = 
+  "yeayyyyy 💙 makasiii yaa… aku sayaaanggg kamuuu, mwaaaa ^3^";
+
+  for(let i=0;i<40;i++){
+    const h=document.createElement('div');
+    h.textContent='💙';
+    h.style.position='fixed';
+    h.style.left=Math.random()*100+'vw';
+    h.style.top='100vh';
+    h.style.fontSize=(16+Math.random()*20)+'px';
+    h.style.animation='up 3s linear forwards';
+    document.body.appendChild(h);
+
+    setTimeout(()=>h.remove(),3000);
+  }
+}
+</script>
+
+<style>
+.fade-out{
+  opacity: 0;
+  transition: 0.6s ease;
+}
+</style>
+
+<script>
+document.querySelectorAll("a[href='olim.html']").forEach(btn=>{
+  btn.addEventListener("click", function(e){
+    e.preventDefault();
+    document.body.classList.add("fade-out");
+
+    setTimeout(()=>{
+      window.location.href = "olim.html";
+    }, 500);
+  });
+});
+</script>
+
+</body>
+</html>
